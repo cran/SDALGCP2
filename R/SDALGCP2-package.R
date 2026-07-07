@@ -1,4 +1,4 @@
-#' SDALGCP2: Fast Spatially Discrete Approximation to Log-Gaussian Cox Processes
+#' SDALGCP2: Discrete Log-Gaussian Cox Processes for Aggregated Disease Counts
 #'
 #' A faster, modernised successor to the \pkg{SDALGCP} package for fitting a
 #' spatially discrete approximation to a log-Gaussian Cox process (SDA-LGCP) to

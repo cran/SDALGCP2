@@ -1,3 +1,19 @@
+# SDALGCP2 0.1.1
+
+* Cap OpenMP to two threads during `R CMD check`. The intro vignette runs a live
+  `sdalgcp()` fit, whose OpenMP-parallel correlation routines defaulted to every
+  core on the host. On CRAN's 24-core Fedora runners this exceeded the two-core
+  check limit, triggering `OMP: Warning #96: Cannot form a team with 24 threads`
+  and an extremely slow (~90 min) vignette re-build that was killed as an ERROR.
+  The package now honours `_R_CHECK_LIMIT_CORES_` in `.onLoad()` and the vignette
+  caps threads explicitly; end users keep the full OpenMP default and the
+  `nthreads` argument.
+* Dropped the unused `bench` package from `Suggests`.
+* Shortened the package title to under 65 characters.
+* Expanded the MALA (Metropolis-adjusted Langevin algorithm) and MCML
+  (Monte Carlo maximum likelihood) acronyms in the DESCRIPTION and removed the
+  surrounding single quotes, per CRAN request.
+
 # SDALGCP2 0.1.0
 
 First public version.

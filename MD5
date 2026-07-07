@@ -1,8 +1,8 @@
-763ef1e8223b655e66d28f4d38601a48 *DESCRIPTION
+0b4240b824b0d487f78dffe5f3f586b7 *DESCRIPTION
 e05be9d82e39967317c9d6806c9afefb *NAMESPACE
-f6884834e4b7925e721ad955532c893d *NEWS.md
+2c39f5cf6da4009c1d0c71ffdeeef930 *NEWS.md
 e1d232467ef2f6b95a254d9bb6d5a415 *R/RcppExports.R
-d4a7075855fe1667be863751bd766044 *R/SDALGCP2-package.R
+a033cd912c0dfcea821c82d8e94c7a96 *R/SDALGCP2-package.R
 d35dda8c719021ed0157926b48d1f2d8 *R/covariance.R
 a8184ab8759e14acbb0ef7349ca4fe90 *R/data.R
 254aeb868d9b3ca9da0b83f3f48bde9b *R/diagnostics.R
@@ -21,15 +21,16 @@ e5bc9f8a60e3c7785d0a4efdeb820251 *R/sdalgcp.R
 fdc8451fb766b21eca1245a7e9e3a0d5 *R/st-covariates.R
 55bb751654475e774291101ea61a338b *R/st.R
 3da539dae81ab09a1af6602fe1a19c9f *R/viz.R
+a90d2402e58764ed8e715ab0f7e252d0 *R/zzz.R
 7c71a37fb54dcbcca1a109a8a57718d9 *README.md
 76e123f5dcc8dee07678412adc0a2a84 *build/partial.rdb
 f5190f1c3982ca65319885c447904fbd *build/vignette.rds
 2ffa42d38da76b47ae89c5837eb8457b *data/liver.rda
 11eab047e530da230c6671a972819e02 *data/sdalgcp_data.rda
 d8c654e5b09848d90cf612850a6b11ae *inst/WORDLIST
-95c2e7f9b0999cd5ced77f75494a4d21 *inst/doc/SDALGCP2-intro.R
-f3365d3231a7270e017fa48b5c8c5b02 *inst/doc/SDALGCP2-intro.Rmd
-6795b953b2b467a182f246ab5b4c6d77 *inst/doc/SDALGCP2-intro.html
+1c202c0a6ad0d108f65e65689c471dc6 *inst/doc/SDALGCP2-intro.R
+94022f3aa45c9961dbbda8cb473410a1 *inst/doc/SDALGCP2-intro.Rmd
+c6647bdb2faf13d5fd9ef406b1f61f15 *inst/doc/SDALGCP2-intro.html
 a77e3a5e8debffd9477efa1515673e91 *inst/doc/misaligned-covariates.Rmd
 fa271ac76f561ab4af8592c36467cf4d *inst/doc/misaligned-covariates.html
 1e48fb69101c6af8495a6a1fabbfa39f *inst/doc/raster-covariates.Rmd
@@ -51,7 +52,7 @@ a42288058ecf5f6831eceddaa0e063f4 *inst/doc/t3_exc_2021.png
 6520dbee1e9c6803cc1e60c5e77c741d *inst/doc/t4_compare.png
 4d926823ebe223de6c0e5d0479104738 *inst/doc/t5_study.png
 0f0086f539b958658d586f4c8724f2b0 *inst/doc/t6_krige.png
-2f5c81d093777610f6f9f5f5bd4b632a *man/SDALGCP2-package.Rd
+9878f54ce7bd39155fe2585c6d23f8f1 *man/SDALGCP2-package.Rd
 7f9fdb0b56b76f845cc1dc606c7e68c9 *man/SDALGCP2.Rd
 78d6ad08a43e7a4077210356fce53af1 *man/SDALGCP2_ST.Rd
 680a94b2e6a106269d66ee9741dad954 *man/SDALGCP2_misaligned.Rd
@@ -98,6 +99,7 @@ eaa18325899dff56b632a8061392206b *man/sda_points.Rd
 71bf3b8195427ba5d7056bea323c6074 *man/sdalgcp.Rd
 4e61e338ab74e9bfb97997a1b2e733f5 *man/sdalgcp_control.Rd
 c16ba918b6ab6916f0d5230d7f1dab21 *man/sdalgcp_data.Rd
+7e04482ff36126118aa716a599052e6a *man/set_omp_num_threads.Rd
 d7c702cd4b66051484166366a2f7effd *man/summary.SDALGCP2.Rd
 c89d6b95d18721894ab45341d0fbc7a6 *src/Makevars
 2c83a94b4f35e4fb6ecc07bafe4e5ffa *src/RcppExports.cpp
@@ -117,7 +119,7 @@ cd3e79da4ba16521d62eee87640c6bcf *tests/testthat/test-nugget.R
 d2617aac5c4f75fd18966789d4552d33 *tests/testthat/test-sdalgcp.R
 8722665a4005da8b14a9c3ae5bf8a2a7 *tests/testthat/test-st.R
 dbb193b315c431f5d4f6d386dc40af1e *tests/testthat/test-viz.R
-f3365d3231a7270e017fa48b5c8c5b02 *vignettes/SDALGCP2-intro.Rmd
+94022f3aa45c9961dbbda8cb473410a1 *vignettes/SDALGCP2-intro.Rmd
 a77e3a5e8debffd9477efa1515673e91 *vignettes/misaligned-covariates.Rmd
 1e48fb69101c6af8495a6a1fabbfa39f *vignettes/raster-covariates.Rmd
 d9f95d63690a61916876bc4cf0f3a164 *vignettes/scale-grid-vs-continuous.Rmd

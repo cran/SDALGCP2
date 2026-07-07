@@ -6,6 +6,13 @@ knitr::opts_chunk$set(collapse = TRUE, comment = "#>", fig.width = 5,
 library(SDALGCP2)
 library(sf)
 
+## ----include = FALSE----------------------------------------------------------
+# The OpenMP-parallel routines default to every core on the host. CRAN's check
+# machines allow at most two cores, so cap the thread count while this vignette
+# rebuilds; ordinary users need not do this.
+SDALGCP2:::set_omp_num_threads(2L)
+
+## -----------------------------------------------------------------------------
 data(sdalgcp_data)
 head(sdalgcp_data)
 
